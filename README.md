@@ -1,4 +1,4 @@
-# 🌦 Weather Dashboard
+#  Weather Dashboard
 
 A responsive Weather Dashboard built using **HTML, CSS, and JavaScript** that retrieves real-time weather information using the **OpenWeatherMap REST API**. The application allows users to search for any city and displays live weather details with a modern, responsive user interface.
 
@@ -133,6 +133,6 @@ Open **index.html** using **Live Server** in Visual Studio Code.
 
 ##  Author
 
-**Adarsh Shiva**
+**Shiva Adarsh**
 
 
